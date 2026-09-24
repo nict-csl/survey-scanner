@@ -1,0 +1,90 @@
+scanner name,type,TCP port count,UDP port count,observed days,reference
+Modat ,Threat Intelligence service,65535,7,91,https://www.modat.io/scanning
+Infrawatch,Threat Intelligence service,65536,2,88,https://infrawatch.com/
+Palo Alto Networks (Cortex-Xpanse),Threat Intelligence service,20743,154,91,https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity
+Censys,Threat Intelligence service,65535,65535,91,https://docs.censys.com/docs/internet-scanning
+Shadowserver,Threat Intelligence service,269,94,91,https://www.shadowserver.org/what-we-do/data-collection/
+Stretchoid, - ,311,79,91,https://stretchoid.com/
+VisionHeight,Threat Intelligence service,217,35,91,https://www.visionheight.com/scan
+Shodan,Threat Intelligence service,65486,90,91,https://www.shodan.io/
+driftnet (internet-measurement.com),Threat Intelligence service,65535,65535,91,https://internet-measurement.com/
+NOKIA (Deepfield),DDoS Detection service,965,46,91,https://www.nokia.com/genomecrawler/
+Onyphe,Threat Intelligence service,3740,56,91,https://smith.probe.onyphe.net/
+CriminalIP,Threat Intelligence service,2808,540,85,https://www.criminalip.io/
+The Recyber Project, - ,990,0,77, - 
+bitsight,Security evaluation service,65535,42,91,https://www.internet-census.org/
+ICT-ISAC,Survey and warning,257,0,52,https://www.ict-isac.jp/news/news20231115.html
+NETSCOUT (Arbor),Threat Intelligence service,5,80,87,https://www.internet-albedo.net/
+Binaryedge,Threat Intelligence service,1371,14,91,https://docs.binaryedge.io/SEv2/blocking/
+SBA Research, - ,0,0,91,https://www.sba-research.org/
+Academy for Internet Research, - ,1490,0,91,https://academyforinternetresearch.org/
+A Recorded Future (Securitytrails),Threat Intelligence service,233,0,91,https://securitytrails.com/
+F6,Threat Intelligence service,1288,0,91,https://scan.f6.security/
+ipip,IP geolocation service,31,5,91,https://en.ipip.net/about.html
+Rapid7 (Project Sonar),Threat Intelligence service,149,22,68,https://www.rapid7.com/research/project-sonar/
+bufferover.run,TLS certificate information service,465,0,91,https://newtls.bufferover.run/
+Qrator (Qrator.Radar),Threat Intelligence service,5,2953,91,https://radar.qrator.net/learn/18?article=37
+GROUP-IB,Attack Surface Management service,66,0,91,https://www.group-ib.com/products/attack-surface-management/
+Limes Security (Alpha Strike Labs),Threat Intelligence service,348,67,91,https://www.alphastrike.io/
+BarkScan,Threat Intelligence service,20,0,91,https://barkscan.com/about
+A10,DDoS Protection service,989,47,69,https://www.a10networks.com/
+Zern,Threat Intelligence service,9945,1,69,https://zern.io/about
+OnlyScans,Threat hunting,37,0,91,https://onlyscans.com/about
+CyberCube,Cyber risk quantification service,25,0,77,https://www.cybcube.com/cybercube-scanning
+UpGuard (CyberResilience),Research,72,2,91,https://cyberresilience.io/cyberresilience
+Yokohama National University,Research,27,1,81,http://133.34.169.31/
+Intrinsec,Threat Intelligence service,8,0,91,https://www.intrinsec.com/
+Max Planck Institute,Research,5,2,91,https://inet-research-scan-1.mpi-inf.mpg.de/
+DomainTools,Threat Intelligence service,1,0,91,https://www.domaintools.com/
+Adscore,Traffic Detection service,0,2,91,https://www.adscore.com/
+FR Cert,Survey and warning,1043,2,90,https://www.cert.ssi.gouv.fr/scans/
+Leakix,Threat Intelligence service,2030,0,9,https://leakix.net/about
+Cybergreen,Threat Intelligence service,0,5,64,https://www.cybergreen.net/
+The Technical University of Munich (TUM),Research,2,1,91,https://net.in.tum.de/projects/gino/scans.html
+Esslingen University of Applied Sciences (Project Patchwatch),Research,50,0,16,http://66.240.192.82/
+TU Dresden,Research,21008,1,56, - 
+internet.survey, - ,16,3,17,http://199.195.248.205/
+FH Muenster,Research,8,0,91,https://fb02itsscan02.fh-muenster.de/
+University of Cambridge,Research,0,15,39,https://cccc-scanner.dtg.cl.cam.ac.uk/
+ipinfo,IP address information service,172,1,43,https://ipinfo.io/census
+"University of California, San Diego",Research,1,0,26,http://169.228.66.212/
+Georgia Institute of Technology, - ,120,55,91,https://scp.cc.gatech.edu/
+Open Port Stats, - ,14307,0,85, - 
+Stanford University,Research,70,17,91,https://research.esrg.stanford.edu/
+University of Twente (Internet Transparency research project),Research,0,1,34,https://please-see-measurements.internet-transparency.org/
+PACKET.TEL,Incident Response Management and Research,167,0,2,https://packet.tel/
+Politecnico di Milano,Research,7,0,11,http://131.175.55.101/
+University of Maryland,Research,7,0,28,https://www.cs.umd.edu/~stekin/scan/
+Root Evidence,Attack Surface Management service,997,0,72,https://scanner-info.rootevidence.com/
+Technical University of Denmark (Digital Ghost Ships),Research,7,0,3,http://130.226.254.28/
+Microsoft (Bing Crawler) ,Web crawl bot,45,1,91,https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0
+ANT lab,Research,0,0,91,https://ant.isi.edu/
+GDNplus,Internet Market Research,3,0,8,https://gdnplus.com/about/
+ESET,End point security product,1,0,23,https://internet-scanner.eset.com/
+Ruhr University Bochum,Research,3,2,87,https://softsec.science/
+ProbeTheNet,Research,3,0,16,https://www.probethenet.com/
+Apple (Applebot),Web crawl bot,5,1,61,https://support.apple.com/ja-jp/HT204683
+Halo Security,Attack Surface Management service,1,0,1,https://www.halosecurity.com/
+Cymru,Threat Intelligence service,0,2,91,https://www.team-cymru.com/
+internettl, - ,12045,33,89, - 
+CAIDA,Research,0,0,91,https://www.caida.org/projects/ioda/
+Cyber OK,Attack Surface Management service,43306,157,72,https://www.cyberok.ru/docs/Abuse%20policy_eng.pdf
+research-scanner.com, - ,29,7,54,http://research-scanner.com/
+BigDataCloud.com,IP address geolocation service,0,0,38,http://165.232.131.98/
+Research knoq, - ,1,0,69, - 
+pocnroll,Research,1,0,1,https://research.pocnroll.com/
+SOCRadar,Threat Intelligence service,126,51,26,https://socradar.io/
+DE-CIX,Internet Service provider,0,0,21, - 
+Facebook (FacebookBot),Web crawl bot,2,0,65,https://developers.facebook.com/docs/sharing/bot
+The Internet Archive,Web crawl bot,2,0,33,http://crawler.archive.org/index.html
+Louisiana State University,Research,2,0,2,https://173.253.128.10/
+Sogou (Sogouspider),Web crawl bot,3,0,2,https://zhanzhang.sogou.com/index.php/help/spider
+University of Michigan,Research,6,4,13,https://cse.engin.umich.edu/about/resources/connection-attempts/
+RWTH Aachen University,Research,1,4,8,http://researchscan.comsys.rwth-aachen.de/
+semrush,Web crawl bot,1,0,6,https://www.semrush.com/
+dataforseo,Web crawl bot,2,0,2,https://dataforseo.com/
+"University of California, Berkeley",Research,3,2,6, - 
+The University of Sydney,Research,0,2,5,https://www.sydney.edu.au/arts/our-research.html
+University of Colorado,Research,0,2,2,http://zbuff-research-scan.colorado.edu/
+Verisign,Internet Infrastructure provider,0,1,1,https://www.verisign.com/
+ByteDance (Bytespider),Web crawl bot,0,1,1,https://www.bytedance.com/en/
