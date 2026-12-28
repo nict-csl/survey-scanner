@@ -32,7 +32,7 @@ BarkScan,Threat Intelligence service,30,0,35,https://barkscan.com/about
 Yokohama National University,Research,27,1,81,http://133.34.169.31/
 FR Cert,Survey and warning,1043,4,80,https://www.cert.ssi.gouv.fr/scans/
 Intrinsec,Threat Intelligence service,8,0,90,https://www.intrinsec.com/
-Adscore,Traffic Detection service,0,2,90,https://www.adscore.com/
+Adscore,Traffic Detection service,0,1,90,https://www.adscore.com/
 Georgia Institute of Technology, - ,45,1,90,https://scp.cc.gatech.edu/
 Max Planck Institute,Research,4,0,90,https://inet-research-scan-1.mpi-inf.mpg.de/
 DomainTools,Threat Intelligence service,1,0,90,https://www.domaintools.com/

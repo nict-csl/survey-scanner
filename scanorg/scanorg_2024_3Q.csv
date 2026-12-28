@@ -24,7 +24,7 @@ Open Port Stats, - ,22799,0,45,http://openportstats.com/
 ipip,Threat Intelligence service,17,0,92,https://security.ipip.net/
 Limes Security (Alpha Strike Labs),Threat Intelligence service,78,50,91,https://www.alphastrike.io/
 UpGuard (CyberResilience),Research,12,2,92,https://cyberresilience.io/cyberresilience
-Adscore,Traffic Detection service,4,7824,83,https://www.adscore.com/
+Adscore,Traffic Detection service,4,2,83,https://www.adscore.com/
 FR Cert,Survey and warning,1069,1,91,https://www.cert.ssi.gouv.fr/scans/
 Intrinsec,Threat Intelligence service,8,0,92,https://www.intrinsec.com/
 University of Twente (Internet Transparency research project),Research,10,0,91,https://please-see-measurements.internet-transparency.org/
